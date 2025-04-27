@@ -132,3 +132,7 @@ dependencies {
 //     iconFontNames: ['AntDesign.ttf', 'Entypo.ttf', 'FontAwesome.ttf'] // Add as needed
 // ]
 // apply from: "../../node_modules/react-native-vector-icons/fonts.gradle"
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
